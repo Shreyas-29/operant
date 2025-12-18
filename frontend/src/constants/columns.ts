@@ -1,4 +1,4 @@
-import { Task } from "@/components/kanban-board";
+import { Task } from "@/components/kanban/kanban-board";
 
 export const COLUMNS = (getColumnTasks: (status: string) => Task[]) => [
     {
